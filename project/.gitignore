@@ -1,0 +1,33 @@
+# Python
+*.pyc
+__pycache__/
+
+# Virtual env
+venv/
+env/
+
+# Django
+*.sqlite3
+db.sqlite3
+/media/
+/staticfiles/
+/static_root/
+/local_settings.py
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+
+# Git
+.git/
+*.log
+
+# Firebase credentials (if any private key files)
+*.json
+firebase-adminsdk*.json
